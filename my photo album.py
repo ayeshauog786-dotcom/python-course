@@ -14,6 +14,10 @@ def show():
     messagebox.showwarning("You were not supposed to click this button")
 btn=Button(window, text="Don't click me", command=show).pack(pady=5)
 
+def show_info():
+    messagebox.showinfo("A heart shaped pizza")
+btn=Button(window, text="show details", command=show_info).pack(pady=5) 
+
 
 window.mainloop()
 
