@@ -1,4 +1,1 @@
-Triangles have three sides
-Pi is 3.14
-Area equals length times width
-Prime numbers divide only by one
+Addition means finding the totalSubtraction means taking awayMultiplication is repeated addition
